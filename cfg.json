@@ -1,0 +1,17 @@
+[
+    {
+        "PROXIES": null, 
+        "DMARKET": {
+            "PUBLIC_KEY": "EnterYourPublicKeyHere",
+            "SECRET_KEY": "EnterYourSecretKeyHere",
+            "AUTH_TOKEN": "EnterYourAuthTokenHere"
+        },
+        "MARKETCSGO": {
+            "PUBLIC_KEY": "EnterYourPublicKeyHere"
+        },
+        "WAXPEER": {
+            "PUBLIC_KEY": "EnterYourPublicKeyHere",
+            "COOKIE": "EnterYourCookieHere"
+        }
+    }
+]
